@@ -28,7 +28,7 @@
 ## 安装（在新终端 / 新机器上复用）
 
 ```bash
-git clone <this-repo-url> ~/workspace/projects/claude-statusline
+git clone https://github.com/muou55555/claude-statusline.git ~/workspace/projects/claude-statusline
 cd ~/workspace/projects/claude-statusline
 ./install.sh
 ```
